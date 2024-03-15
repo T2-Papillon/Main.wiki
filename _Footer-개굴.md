@@ -1,1 +1,0 @@
-안녕하세요 Papillon footer 입니다.
