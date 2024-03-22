@@ -1,6 +1,6 @@
 <br>
 
-# 1. GIT 브랜치 전략 세우기
+# 1. GIT 브랜치 전략
 
 * `main` : 운영환경에 배포될 수 있는 코드를 모아둔다.
 * `develop` : 다음 버전 기능이 담긴 코드로, 기능을 운영환경에 업데이트 할 때 main으로 merge한다.
@@ -63,7 +63,7 @@ PR 내용 :
 <br>
 <br>
 
-# 3. GIT 브랜치 보호규칙 세우기
+# 3. GIT 브랜치 보호규칙
 <img width="1227" alt="image" src="https://github.com/T2-Papillon/Main/assets/145534055/ea5f1846-4736-47d1-9ea1-bed92a6aee6c">
 
 ### ✅ main
