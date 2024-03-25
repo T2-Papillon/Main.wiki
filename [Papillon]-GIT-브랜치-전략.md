@@ -55,7 +55,7 @@ PR 내용 :
 ```
 
 ### 🔎 예시
-PR 제목 : `entity_v0.1.0/dana`
+PR 제목 : [ADD] 직원 관련 엔티티 추가
 
 PR 내용 :
 ![image](https://github.com/T2-Papillon/Main/assets/145534055/5478581b-06f9-408e-874a-95a65ebeb420)
